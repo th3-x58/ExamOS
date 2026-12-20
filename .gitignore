@@ -1,0 +1,30 @@
+# Gradle & Kotlin
+.gradle/
+.kotlin/
+build/
+**/build/
+
+# Local configuration
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Built APKs / Bundles
+*.apk
+*.aab
+*.ap_
+
+# Keystores / Signing
+*.jks
+*.keystore
+
+# Logs
+*.log
+
+# macOS
+.DS_Store

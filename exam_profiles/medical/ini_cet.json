@@ -1,0 +1,107 @@
+{
+  "id": "ini_cet",
+  "ownerProfileId": null,
+  "name": "INI-CET",
+  "shortName": "INI-CET",
+  "category": "MEDICAL_ENTRANCE",
+  "year": 2026,
+  "stage": "PG Medical Entrance",
+  "paper": "AIIMS / JIPMER / PGIMER (4 Parts)",
+  "durationMinutes": 180,
+  "sectionalTimingEnabled": true,
+  "totalQuestions": 200,
+  "maxMarks": 200.0,
+  "defaultPositiveMarks": 1.0,
+  "defaultNegativeMarks": 0.33,
+  "questionTypeMarkingOverrides": {},
+  "sections": [
+    {
+      "id": "inicet_p1",
+      "name": "Part 1",
+      "subject": "Pre & Para-Clinical",
+      "questionCount": 50,
+      "durationMinutes": 45,
+      "markingOverride": {
+        "positiveMarks": 1.0,
+        "negativeMarks": 0.33,
+        "partialMarkingType": "NONE",
+        "zeroMarksOnUnattempted": true,
+        "numericalTolerance": 0.01
+      },
+      "allowedQuestionTypes": ["SINGLE_CHOICE_MCQ", "MULTIPLE_CHOICE_MCQ", "IMAGE_BASED", "CASE_BASED"],
+      "navigationRule": "LOCKED_AFTER_EXIT",
+      "optionalGroup": null
+    },
+    {
+      "id": "inicet_p2",
+      "name": "Part 2",
+      "subject": "Para & Clinical",
+      "questionCount": 50,
+      "durationMinutes": 45,
+      "markingOverride": {
+        "positiveMarks": 1.0,
+        "negativeMarks": 0.33,
+        "partialMarkingType": "NONE",
+        "zeroMarksOnUnattempted": true,
+        "numericalTolerance": 0.01
+      },
+      "allowedQuestionTypes": ["SINGLE_CHOICE_MCQ", "MULTIPLE_CHOICE_MCQ", "IMAGE_BASED", "CASE_BASED"],
+      "navigationRule": "LOCKED_AFTER_EXIT",
+      "optionalGroup": null
+    },
+    {
+      "id": "inicet_p3",
+      "name": "Part 3",
+      "subject": "Clinical Core",
+      "questionCount": 50,
+      "durationMinutes": 45,
+      "markingOverride": {
+        "positiveMarks": 1.0,
+        "negativeMarks": 0.33,
+        "partialMarkingType": "NONE",
+        "zeroMarksOnUnattempted": true,
+        "numericalTolerance": 0.01
+      },
+      "allowedQuestionTypes": ["SINGLE_CHOICE_MCQ", "MULTIPLE_CHOICE_MCQ", "IMAGE_BASED", "CASE_BASED"],
+      "navigationRule": "LOCKED_AFTER_EXIT",
+      "optionalGroup": null
+    },
+    {
+      "id": "inicet_p4",
+      "name": "Part 4",
+      "subject": "Allied Clinical",
+      "questionCount": 50,
+      "durationMinutes": 45,
+      "markingOverride": {
+        "positiveMarks": 1.0,
+        "negativeMarks": 0.33,
+        "partialMarkingType": "NONE",
+        "zeroMarksOnUnattempted": true,
+        "numericalTolerance": 0.01
+      },
+      "allowedQuestionTypes": ["SINGLE_CHOICE_MCQ", "MULTIPLE_CHOICE_MCQ", "IMAGE_BASED", "CASE_BASED"],
+      "navigationRule": "LOCKED_AFTER_EXIT",
+      "optionalGroup": null
+    }
+  ],
+  "subjects": [
+    "Anatomy", "Physiology", "Biochemistry", "Pathology", "Pharmacology",
+    "Microbiology", "Forensic Medicine", "PSM", "ENT", "Ophthalmology",
+    "Medicine", "Surgery", "OBG", "Pediatrics", "Orthopedics",
+    "Psychiatry", "Dermatology", "Anesthesia", "Radiology"
+  ],
+  "topics": [
+    "Image-Based Diagnosis", "Immunology", "Cardiology", "Neuroanatomy", "Assertion-Reason"
+  ],
+  "optionalSubjects": [],
+  "difficultyDistribution": {"EASY": 25, "MEDIUM": 50, "DIFFICULT": 25},
+  "navigationRule": "LOCKED_AFTER_EXIT",
+  "verificationStatus": "EDITABLE_TEMPLATE",
+  "verificationNote": "Editable template — verify current pattern, part locking, and negative marking against the latest AIIMS INI-CET prospectus.",
+  "sourceDate": "2026-12-10",
+  "sourceReference": null,
+  "version": 1,
+  "isBuiltIn": true,
+  "createdAtEpochMs": 0,
+  "updatedAtEpochMs": 0
+}

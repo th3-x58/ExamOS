@@ -1,0 +1,73 @@
+{
+  "id": "fmge",
+  "ownerProfileId": null,
+  "name": "FMGE",
+  "shortName": "FMGE",
+  "category": "MEDICAL_ENTRANCE",
+  "year": 2026,
+  "stage": "PG Medical Screening Test",
+  "paper": "Part I & Part II",
+  "durationMinutes": 300,
+  "sectionalTimingEnabled": true,
+  "totalQuestions": 300,
+  "maxMarks": 300.0,
+  "defaultPositiveMarks": 1.0,
+  "defaultNegativeMarks": 0.0,
+  "questionTypeMarkingOverrides": {},
+  "sections": [
+    {
+      "id": "fmge_1",
+      "name": "Part I",
+      "subject": "Pre & Para-Clinical",
+      "questionCount": 150,
+      "durationMinutes": 150,
+      "markingOverride": {
+        "positiveMarks": 1.0,
+        "negativeMarks": 0.0,
+        "partialMarkingType": "NONE",
+        "zeroMarksOnUnattempted": true,
+        "numericalTolerance": 0.01
+      },
+      "allowedQuestionTypes": ["SINGLE_CHOICE_MCQ", "IMAGE_BASED", "CASE_BASED"],
+      "navigationRule": "SEQUENTIAL_ONLY",
+      "optionalGroup": null
+    },
+    {
+      "id": "fmge_2",
+      "name": "Part II",
+      "subject": "Clinical Subjects",
+      "questionCount": 150,
+      "durationMinutes": 150,
+      "markingOverride": {
+        "positiveMarks": 1.0,
+        "negativeMarks": 0.0,
+        "partialMarkingType": "NONE",
+        "zeroMarksOnUnattempted": true,
+        "numericalTolerance": 0.01
+      },
+      "allowedQuestionTypes": ["SINGLE_CHOICE_MCQ", "IMAGE_BASED", "CASE_BASED"],
+      "navigationRule": "SEQUENTIAL_ONLY",
+      "optionalGroup": null
+    }
+  ],
+  "subjects": [
+    "Anatomy", "Physiology", "Biochemistry", "Pathology", "Pharmacology",
+    "Microbiology", "Forensic Medicine", "PSM", "ENT", "Ophthalmology",
+    "Medicine", "Surgery", "OBG", "Pediatrics", "Orthopedics",
+    "Psychiatry", "Dermatology", "Anesthesia", "Radiology"
+  ],
+  "topics": [
+    "Epidemiology", "Infectious Diseases", "Obstetrics", "General Surgery", "Basic Sciences"
+  ],
+  "optionalSubjects": [],
+  "difficultyDistribution": {"EASY": 35, "MEDIUM": 45, "DIFFICULT": 20},
+  "navigationRule": "SEQUENTIAL_ONLY",
+  "verificationStatus": "EDITABLE_TEMPLATE",
+  "verificationNote": "Editable template — verify current pattern and qualifying criteria against the latest NBEMS FMGE information bulletin.",
+  "sourceDate": "2026-12-10",
+  "sourceReference": null,
+  "version": 1,
+  "isBuiltIn": true,
+  "createdAtEpochMs": 0,
+  "updatedAtEpochMs": 0
+}

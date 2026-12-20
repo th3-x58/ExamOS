@@ -1,0 +1,125 @@
+{
+  "id": "neet_pg",
+  "ownerProfileId": null,
+  "name": "NEET PG",
+  "shortName": "NEET PG",
+  "category": "MEDICAL_ENTRANCE",
+  "year": 2026,
+  "stage": "PG Medical Entrance",
+  "paper": "Time-Bound 5 Sections (A-E)",
+  "durationMinutes": 210,
+  "sectionalTimingEnabled": true,
+  "totalQuestions": 200,
+  "maxMarks": 800.0,
+  "defaultPositiveMarks": 4.0,
+  "defaultNegativeMarks": 1.0,
+  "questionTypeMarkingOverrides": {},
+  "sections": [
+    {
+      "id": "neetpg_a",
+      "name": "Section A",
+      "subject": "Pre-Clinical",
+      "questionCount": 40,
+      "durationMinutes": 42,
+      "markingOverride": {
+        "positiveMarks": 4.0,
+        "negativeMarks": 1.0,
+        "partialMarkingType": "NONE",
+        "zeroMarksOnUnattempted": true,
+        "numericalTolerance": 0.01
+      },
+      "allowedQuestionTypes": ["SINGLE_CHOICE_MCQ", "IMAGE_BASED", "CASE_BASED"],
+      "navigationRule": "LOCKED_AFTER_EXIT",
+      "optionalGroup": null
+    },
+    {
+      "id": "neetpg_b",
+      "name": "Section B",
+      "subject": "Para-Clinical",
+      "questionCount": 40,
+      "durationMinutes": 42,
+      "markingOverride": {
+        "positiveMarks": 4.0,
+        "negativeMarks": 1.0,
+        "partialMarkingType": "NONE",
+        "zeroMarksOnUnattempted": true,
+        "numericalTolerance": 0.01
+      },
+      "allowedQuestionTypes": ["SINGLE_CHOICE_MCQ", "IMAGE_BASED", "CASE_BASED"],
+      "navigationRule": "LOCKED_AFTER_EXIT",
+      "optionalGroup": null
+    },
+    {
+      "id": "neetpg_c",
+      "name": "Section C",
+      "subject": "Clinical I",
+      "questionCount": 40,
+      "durationMinutes": 42,
+      "markingOverride": {
+        "positiveMarks": 4.0,
+        "negativeMarks": 1.0,
+        "partialMarkingType": "NONE",
+        "zeroMarksOnUnattempted": true,
+        "numericalTolerance": 0.01
+      },
+      "allowedQuestionTypes": ["SINGLE_CHOICE_MCQ", "IMAGE_BASED", "CASE_BASED"],
+      "navigationRule": "LOCKED_AFTER_EXIT",
+      "optionalGroup": null
+    },
+    {
+      "id": "neetpg_d",
+      "name": "Section D",
+      "subject": "Clinical II",
+      "questionCount": 40,
+      "durationMinutes": 42,
+      "markingOverride": {
+        "positiveMarks": 4.0,
+        "negativeMarks": 1.0,
+        "partialMarkingType": "NONE",
+        "zeroMarksOnUnattempted": true,
+        "numericalTolerance": 0.01
+      },
+      "allowedQuestionTypes": ["SINGLE_CHOICE_MCQ", "IMAGE_BASED", "CASE_BASED"],
+      "navigationRule": "LOCKED_AFTER_EXIT",
+      "optionalGroup": null
+    },
+    {
+      "id": "neetpg_e",
+      "name": "Section E",
+      "subject": "Clinical III",
+      "questionCount": 40,
+      "durationMinutes": 42,
+      "markingOverride": {
+        "positiveMarks": 4.0,
+        "negativeMarks": 1.0,
+        "partialMarkingType": "NONE",
+        "zeroMarksOnUnattempted": true,
+        "numericalTolerance": 0.01
+      },
+      "allowedQuestionTypes": ["SINGLE_CHOICE_MCQ", "IMAGE_BASED", "CASE_BASED"],
+      "navigationRule": "LOCKED_AFTER_EXIT",
+      "optionalGroup": null
+    }
+  ],
+  "subjects": [
+    "Anatomy", "Physiology", "Biochemistry", "Pathology", "Pharmacology",
+    "Microbiology", "Forensic Medicine", "PSM", "ENT", "Ophthalmology",
+    "Medicine", "Surgery", "OBG", "Pediatrics", "Orthopedics",
+    "Psychiatry", "Dermatology", "Anesthesia", "Radiology"
+  ],
+  "topics": [
+    "Clinical Vignettes", "Systemic Pathology", "Antimicrobials", "Trauma & Emergency",
+    "Neuroanatomy", "Cardiology", "Endocrinology", "Obstetrics"
+  ],
+  "optionalSubjects": [],
+  "difficultyDistribution": {"EASY": 30, "MEDIUM": 50, "DIFFICULT": 20},
+  "navigationRule": "LOCKED_AFTER_EXIT",
+  "verificationStatus": "EDITABLE_TEMPLATE",
+  "verificationNote": "Editable template — verify current examination pattern, sectional timing, and marking rules against the latest NBEMS official notification.",
+  "sourceDate": "2026-12-10",
+  "sourceReference": null,
+  "version": 1,
+  "isBuiltIn": true,
+  "createdAtEpochMs": 0,
+  "updatedAtEpochMs": 0
+}
